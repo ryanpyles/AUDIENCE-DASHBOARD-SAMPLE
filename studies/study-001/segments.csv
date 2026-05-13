@@ -1,0 +1,14 @@
+# segments.csv — audience segment breakdown for the Segments page
+# Required columns:
+#   segment    — segment name (string)
+#   size       — segment size in thousands (number)
+#   index      — index vs general population, 100 = average (number)
+#   reach_pct  — percent of segment reached (number 0-100)
+segment,size,index,reach_pct
+Affluent Urban 25-34,2840,138,71.2
+Affluent Urban 35-44,3120,142,68.4
+Suburban Families,4760,108,54.1
+Cord-Cutters,3890,156,79.8
+Sports Enthusiasts,2210,124,62.3
+Streaming-First 18-24,1980,168,84.6
+Light TV Viewers,5230,82,38.9

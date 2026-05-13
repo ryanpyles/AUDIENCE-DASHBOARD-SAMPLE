@@ -1,0 +1,14 @@
+# reach.csv — channel-level reach data for the Reach page
+# Required columns:
+#   channel        — channel name (string)
+#   impressions    — total impressions in millions (number)
+#   unique_reach   — unique viewers in millions (number)
+#   frequency      — average frequency (number)
+channel,impressions,unique_reach,frequency
+Connected TV,28.4,12.6,2.3
+YouTube,19.7,9.8,2.0
+TikTok,14.2,8.4,1.7
+Instagram,11.8,6.9,1.7
+Hulu Ad-Supported,9.6,4.7,2.0
+Roku Channel,6.3,3.1,2.0
+Linear TV,4.8,2.4,2.0

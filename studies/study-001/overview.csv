@@ -1,0 +1,13 @@
+# overview.csv — top-line KPIs for the Overview page
+# Required columns:
+#   metric  — display label (string)
+#   value   — current period value (number)
+#   delta   — change vs prior period (number; can be negative)
+#   unit    — display unit: %, M, K, or empty (string)
+metric,value,delta,unit
+Total Reach,42.7,3.2,M
+Unique Viewers,18.4,1.1,M
+Avg. Frequency,2.3,-0.1,
+Engagement Rate,68.4,2.7,%
+Brand Recall,54.1,4.8,%
+Completion Rate,82.6,1.4,%
